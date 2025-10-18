@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mangalore Fresh Fish - Delivered Fresh Weekly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container header-container">
+        <div class="brand">
+          <img src="./images/logo.jpg" class="logo" alt="logo" />
+          <div><h1>Mangalore Fresh Fish</h1></div>
+        </div>
+        <nav>
+          <div class="search-container">
+            <input
+              type="text"
+              id="search-bar"
+              placeholder="Search for fish..."
+            />
+          </div>
+          <button id="cart-icon" class="btn btn-ghost">
+            Cart <span id="cart-count" class="cart-count">0</span>
+          </button>
+          <div id="auth-area">
+            <button id="btn-login" class="btn btn-ghost">Login</button>
+            <button id="btn-signup" class="btn btn-primary">Sign up</button>
+          </div>
+          <div
+            id="user-area"
+            style="display: none; align-items: center; gap: 15px"
+          >
+            <span id="user-name" class="badge"></span>
+            <a
+              href="admin.html"
+              id="admin-link"
+              class="btn btn-primary"
+              style="display: none"
+              >Admin Panel</a
+            >
+            <button id="btn-logout" class="btn btn-ghost">Logout</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+          <div class="hero-text">
+            <h1>From Dock to Doorstep, Unmatched Freshness.</h1>
+            <p class="muted">
+              Experience the authentic taste of Mangalorean seafood. We deliver
+              premium, fresh-caught fish directly to you every weekend.
+            </p>
+            <a href="#products-section" class="btn btn-primary cta-button"
+              >SHOP THIS WEEK'S CATCH</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="products-section" class="products-section">
+        <div class="container">
+          <h2 class="section-title">This Week's Selection</h2>
+          <div id="product-grid" class="card-grid"></div>
+        </div>
+      </section>
+
+      <section class="why-choose-us">
+        <div class="container">
+          <h2 class="section-title">Our Commitment to Quality</h2>
+          <div class="features-grid">
+            <div class="feature-item">
+              <div class="feature-icon">⚓</div>
+              <h3>Directly Sourced</h3>
+              <p>
+                We partner with local fishermen to bring you the freshest catch,
+                cutting out the middleman.
+              </p>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">🌿</div>
+              <h3>100% Natural</h3>
+              <p>
+                Our seafood is completely free from chemicals, preservatives,
+                and antibiotics.
+              </p>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">🚚</div>
+              <h3>Weekend Delivery</h3>
+              <p>
+                Place your order during the week and get it delivered fresh to
+                your door on Saturday or Sunday.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h3>Mangalore Fresh Fish</h3>
+            <p>
+              Your weekly link to the coast. Bringing the freshest seafood from
+              the net to your kitchen.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#products-section">Shop</a></li>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Delivery Info</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Contact Support</h3>
+            <p>For any query related to your order, please reach out to us.</p>
+            <p><strong>Admin Contact:</strong> +91 6364101127</p>
+            <p><strong>Email:</strong> support@mangalorefresh.fish</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Mangalore Fresh Fish. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <div id="modal-container"></div>
+    <div id="toast-container"></div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
